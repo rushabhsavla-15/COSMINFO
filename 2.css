@@ -1,0 +1,51 @@
+﻿input {
+	font-family: Arial, Helvetica, sans-serif;
+	width:450px;
+	height:35px;
+	border:1.5px solid maroon;
+	border-radius:6px;
+}
+#addbtn
+{
+	font-family: Arial, Helvetica, sans-serif;
+	width: 95px;
+	height: 35px;
+	border: 3px solid green;
+	border-radius: 6px;
+	background-color: white;
+	color: #009933;
+}
+#cancelbtn
+{
+	font-family: Arial, Helvetica, sans-serif;
+	width: 95px;
+	height: 35px;
+	border: 3px solid red;
+	border-radius: 6px;
+	background-color: white;
+	color: #FF0000;
+}
+#addbtn:hover
+{
+	border-width: thin;
+	border-color: #000000;
+	color: black;
+	background-color: lime;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 20px;
+}
+#cancelbtn:hover
+{
+	border-width: thin;
+	border-color: #000000;
+	color: black;
+	background-color: #FF5050;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 20px;
+}
+#description
+{ width:450px;
+  height:105px;
+  border-radius: 6px;
+	
+}
